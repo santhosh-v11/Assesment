@@ -1,0 +1,3557 @@
+[
+    {
+        "categoryId": 100,
+        "name": "Farmer",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 101,
+                "name": "Grain Pulses And Cerals",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 102,
+                "name": "Spices&Condiments",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 103,
+                "name": "Fruits and Vegetables",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 104,
+                "name": "Oilseeds",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 105,
+                "name": "Floriculture",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 106,
+                "name": "Herbs and Herbal products",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 107,
+                "name": "Dry Fruits and Dehydrated products",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 108,
+                "name": "Rubber forages",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 109,
+                "name": "Seeds",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 110,
+                "name": "Cotton,Sugarcane and Coconut",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 112,
+                "name": "Livestock Products",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 114,
+                "name": "Organic Products",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 115,
+                "name": "Spinach & Tuber",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 116,
+                "name": "Others",
+                "mainCategoryId": 100,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 200,
+        "name": "Pharmacy",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 201,
+                "name": "Fitness and Supplements",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 202,
+                "name": "Health care Devices",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 203,
+                "name": "COVID test & Preventions",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 204,
+                "name": "Sanitizers & Handwash",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 205,
+                "name": "Hair, Skin &Weight Care",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 206,
+                "name": "Immunity Boosters",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 207,
+                "name": "Homeopathy",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 208,
+                "name": "Ayurveda Products",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 209,
+                "name": "Lab Test",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 210,
+                "name": "Surgicals Equipments",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 211,
+                "name": "Mom & Baby Care",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 212,
+                "name": "Bone, Joint & Muscule Care",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 213,
+                "name": "Diabetes(Medicine,Sugar Substitues,Diet)",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 214,
+                "name": "Home & Womens Care",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 215,
+                "name": "Pet Care",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 216,
+                "name": "Others",
+                "mainCategoryId": 200,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 300,
+        "name": "Stationary",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 301,
+                "name": "Papers",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 302,
+                "name": "Office Basics",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 303,
+                "name": "Pens&Writting",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 304,
+                "name": "School Supplies",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 305,
+                "name": "Files and Folders",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 306,
+                "name": "Desk Accessories",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 307,
+                "name": "Ink & Toner Cartridges",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 308,
+                "name": "Art&Craft",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 309,
+                "name": "Organisers",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 310,
+                "name": "Tapes & Adhesives",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 311,
+                "name": "Others",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 312,
+                "name": "D Cut Bags",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 313,
+                "name": "Covers",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 315,
+                "name": "Clothing Accessories",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 316,
+                "name": "BOPP Cover,Bags",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 317,
+                "name": "Bag",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 318,
+                "name": "Xerox and Printout",
+                "mainCategoryId": 300,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 400,
+        "name": "Departmental Store",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 401,
+                "name": "Fruits and Vegetables",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 402,
+                "name": "Foodgrains, Oil & Masala",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 403,
+                "name": "Bakery, Cakes & Dairy Products",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 404,
+                "name": "Coffee, Tea & Beverages",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 405,
+                "name": "Snack & Branded Foods",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 406,
+                "name": "Beauty & Grooming",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 407,
+                "name": "Luxury Beauty & Make-Up",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 408,
+                "name": "Fragrances & Deos",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 409,
+                "name": "Cleaning & Household Products",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 410,
+                "name": "Meat, Poultry & Seafood",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 411,
+                "name": "Diet & Nutrition",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 412,
+                "name": "Health & Personal Care",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 413,
+                "name": "Personal Care Appliances",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 414,
+                "name": "Hampers & Gourmet Gifts",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 415,
+                "name": "Womens & Baby Care",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 416,
+                "name": "Kitchen, Garden & Pets",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 417,
+                "name": "Ayurvedic Products",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 418,
+                "name": "Others",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 419,
+                "name": "Sweets",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 420,
+                "name": "Perfumes",
+                "mainCategoryId": 400,
+                "imageUrl": "SUB_CATEGORY/4153de83-4a1b-4af3-ace6-15bc2be38624"
+            },
+            {
+                "categoryId": 421,
+                "name": "Nuts and Dry Fruits",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 422,
+                "name": "Honey",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 423,
+                "name": "Millets",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 424,
+                "name": "Seeds",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 425,
+                "name": "Packing Materials",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 426,
+                "name": "Toppings",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 427,
+                "name": "Toppers",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 428,
+                "name": "Creams and Chocolate",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 429,
+                "name": "Coffee Products",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 430,
+                "name": "Sugar",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 431,
+                "name": "PalmJaggery,Candy",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 432,
+                "name": "Shivam Sweets 60 MRP",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 433,
+                "name": "Sweets 150 MRP",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 434,
+                "name": "Sweets 75 MRP",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 435,
+                "name": "Sweets 200 MRP",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 436,
+                "name": "Bucket",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 437,
+                "name": "confectionary",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 438,
+                "name": "Sweets 250 MRP",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 439,
+                "name": "Sweets 60 MRP",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 440,
+                "name": "Cereals and Grains",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 441,
+                "name": "Masala",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 442,
+                "name": "Oil",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 443,
+                "name": "Salt",
+                "mainCategoryId": 400,
+                "imageUrl": "SUB_CATEGORY/84a2c2e5-88a5-4460-a157-dffb5a633609"
+            },
+            {
+                "categoryId": 444,
+                "name": "Rice Bags",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 445,
+                "name": "Aata Flour",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 446,
+                "name": "Bathing Soap",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 447,
+                "name": "Washing Soap",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 448,
+                "name": "Washing Liquid",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 449,
+                "name": "Tea Products",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 450,
+                "name": "Snacks and Biscuit",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 451,
+                "name": "Noodles and pasta",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 452,
+                "name": "Toothpaste and Brush",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 453,
+                "name": "Ghee",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 454,
+                "name": "Hair Oil",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 455,
+                "name": "Food Oil",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 456,
+                "name": "Pooja Items",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 457,
+                "name": "Dals",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 458,
+                "name": "Animal Foods",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 459,
+                "name": "Groceries",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 460,
+                "name": "Mosquito Killer",
+                "mainCategoryId": 400,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 500,
+        "name": "Hotels",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 501,
+                "name": "South Indian Specials",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 502,
+                "name": "North Indian Specials",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 503,
+                "name": "Beverages",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 504,
+                "name": "Veg/Non-Veg List",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 505,
+                "name": "Pocket Friendly Meals",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 506,
+                "name": "Breakfast",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 508,
+                "name": "Snacks",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 509,
+                "name": "Chinese Specials",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 510,
+                "name": "Lacha Paratha Special's",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 511,
+                "name": "Ice Creams & Fresh Juices",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 512,
+                "name": "Briyani Varieties",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 513,
+                "name": "Street Foods",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 514,
+                "name": "Others",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 515,
+                "name": "Shawarma",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 516,
+                "name": "Meals",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 517,
+                "name": "Soups",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 518,
+                "name": "Breads",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 519,
+                "name": "Fried Rice / Noodles",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 520,
+                "name": "Sandwiches",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 521,
+                "name": "Curries",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 522,
+                "name": "Tandoori Varieties",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 523,
+                "name": "Sea Foods",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 524,
+                "name": "Gravy Varieties",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 525,
+                "name": "Chinese",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 526,
+                "name": "Vegetarian",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 527,
+                "name": "Non - Vegetarian",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 528,
+                "name": "Pizza",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 529,
+                "name": "Burger",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 530,
+                "name": "Fried Rice",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 531,
+                "name": "Fried Noodles",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 532,
+                "name": "Veg - Starter\t\t\t",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 533,
+                "name": "Non Veg - Starter",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 534,
+                "name": "Fast Food",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 535,
+                "name": "Salads",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 536,
+                "name": "Ice Creams",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 537,
+                "name": "Fresh Juice",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 538,
+                "name": "MilkShakes",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 539,
+                "name": "Hot Beverages",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 540,
+                "name": "Parotta",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 541,
+                "name": "Dinner",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 542,
+                "name": "Mojito",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 543,
+                "name": "Kebabs",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 544,
+                "name": "Pasta",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 545,
+                "name": "Rolls",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 546,
+                "name": "Pancake",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 547,
+                "name": "Khichdi",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 548,
+                "name": "Falooda",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 549,
+                "name": "Wrap",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 550,
+                "name": "Sizzler",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 551,
+                "name": "Burrito",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 552,
+                "name": "Alfaham",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 553,
+                "name": "BBQ",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 554,
+                "name": "Tandoori",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 555,
+                "name": "Mutton",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 556,
+                "name": "Prawn",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 557,
+                "name": "Fish",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 558,
+                "name": "Squid",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 559,
+                "name": "Egg",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 560,
+                "name": "Veg Gravy",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 561,
+                "name": "Chicken Gravy",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 562,
+                "name": "Dessert",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 563,
+                "name": "Maggi",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 564,
+                "name": "Rice",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 565,
+                "name": "Pulo",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 566,
+                "name": "Dosa",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 567,
+                "name": "Chicken",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 568,
+                "name": "Non Veg Gravy",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 569,
+                "name": "Grill Chicken",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 570,
+                "name": "Crab",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 571,
+                "name": "Momos",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 572,
+                "name": "Fries",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 573,
+                "name": "Combo",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 574,
+                "name": "Traditionals",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 575,
+                "name": "Special Menu",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 576,
+                "name": "Burmese Food",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 577,
+                "name": "Atho",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 578,
+                "name": "Platter",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 579,
+                "name": "Skewers",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 580,
+                "name": "Starters",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 581,
+                "name": "Variety Rice",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 582,
+                "name": "Milk",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 583,
+                "name": "Gulab Jamun",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 584,
+                "name": "Rose Milk",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 585,
+                "name": "Lassi",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 586,
+                "name": "Tender Coconut Juice",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 587,
+                "name": "Soda",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 588,
+                "name": "Cock Tail",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 589,
+                "name": "Icecream Milkshake",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 590,
+                "name": "Choco Spl",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 591,
+                "name": "Flavoured Milk",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 592,
+                "name": "Waffle",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 593,
+                "name": "Healthy Drinks ",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 594,
+                "name": "FreshFruit Milkshake",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 595,
+                "name": "Py Cafe Special",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 596,
+                "name": "Berry Up",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 597,
+                "name": "Monster Shake",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 598,
+                "name": "Veg Sandwidch",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 599,
+                "name": "Choco Sandwidch",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 600,
+                "name": "Chicken Sandwidch",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 601,
+                "name": "CALAMARI",
+                "mainCategoryId": 500,
+                "imageUrl": "SUB_CATEGORY/dd9eb827-d812-47ef-b87b-635c9f47d757"
+            },
+            {
+                "categoryId": 602,
+                "name": "Tea & Coffee",
+                "mainCategoryId": 500,
+                "imageUrl": "SUB_CATEGORY/bdad15f5-c135-4f1f-8cba-c4ab03fd3269"
+            },
+            {
+                "categoryId": 603,
+                "name": "Nuggets",
+                "mainCategoryId": 500,
+                "imageUrl": "SUB_CATEGORY/9d3fd7a8-5a2e-4659-bf52-7c3ff64ae824"
+            },
+            {
+                "categoryId": 604,
+                "name": "Ghee Rice",
+                "mainCategoryId": 500,
+                "imageUrl": "SUB_CATEGORY/60d72d3c-ae57-4067-a45b-460037e77a61"
+            },
+            {
+                "categoryId": 605,
+                "name": "Kaadai",
+                "mainCategoryId": 500,
+                "imageUrl": "SUB_CATEGORY/64ddf88a-2a94-497f-ab41-f8527f16d3b1"
+            },
+            {
+                "categoryId": 606,
+                "name": "Sandwich",
+                "mainCategoryId": 500,
+                "imageUrl": "SUB_CATEGORY/b31dedd2-f84f-4936-82a9-a0e9a252cc9a"
+            },
+            {
+                "categoryId": 607,
+                "name": "Noodles",
+                "mainCategoryId": 500,
+                "imageUrl": "SUB_CATEGORY/f4bd1039-eb56-49a8-b3fb-ba7aa553a214"
+            },
+            {
+                "categoryId": 608,
+                "name": "Bucket Chicken",
+                "mainCategoryId": 500,
+                "imageUrl": "SUB_CATEGORY/351ae48f-81d2-47e6-8d08-d37cf6732ed1"
+            },
+            {
+                "categoryId": 609,
+                "name": "Main course",
+                "mainCategoryId": 500,
+                "imageUrl": "SUB_CATEGORY/a61ab115-0278-4af4-ae6f-37c6aee4c620"
+            },
+            {
+                "categoryId": 610,
+                "name": "Nattu Koli",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 611,
+                "name": "NKAS Sepecial",
+                "mainCategoryId": 500,
+                "imageUrl": "SUB_CATEGORY/7b958075-d24c-4df3-9f37-70f3cdc50ed2"
+            },
+            {
+                "categoryId": 612,
+                "name": "NKAS Restaurant",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 613,
+                "name": "WHITE SAUCE",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 614,
+                "name": "Tea",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 615,
+                "name": "Coffee",
+                "mainCategoryId": 500,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 600,
+        "name": "Mens Fashion",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 616,
+                "name": "Others",
+                "mainCategoryId": 600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 617,
+                "name": "Casual Wears",
+                "mainCategoryId": 600,
+                "imageUrl": ""
+            },
+            {
+                "categoryId": 618,
+                "name": "Formal Wears",
+                "mainCategoryId": 600,
+                "imageUrl": ""
+            },
+            {
+                "categoryId": 619,
+                "name": "T Shirts",
+                "mainCategoryId": 600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 620,
+                "name": "Shirts",
+                "mainCategoryId": 600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 621,
+                "name": "Kids Wear",
+                "mainCategoryId": 600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 622,
+                "name": "Jeans",
+                "mainCategoryId": 600,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 700,
+        "name": "Womens Fashion",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 701,
+                "name": "Clothing",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 702,
+                "name": "Western & Ethnic Wear",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 703,
+                "name": "Lingerie & Nightwear",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 704,
+                "name": "Personal Care Appliances",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 705,
+                "name": "Deodorants & Perfumes",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 706,
+                "name": "Dress material",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 707,
+                "name": "Footwears(Slippers, Flip- Flop's &Heels )",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 708,
+                "name": "Innerwears",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 709,
+                "name": "Womens Blouse & Party Wear",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 710,
+                "name": "Handloom & Handicraft Store",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 711,
+                "name": "Top Brands",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 712,
+                "name": "Watches, Handbags & Clutches",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 713,
+                "name": "Gold, Diamond & Fashion Jewellery",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 714,
+                "name": "Sunglasses",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 715,
+                "name": "Ballerinas",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 716,
+                "name": "The Designer Boutique",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 717,
+                "name": "Sportswear",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 718,
+                "name": "Shoes & Fashion Sandals",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 719,
+                "name": "Others",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 720,
+                "name": "Saree",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 721,
+                "name": "Kurtis",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 722,
+                "name": "Leggings",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 723,
+                "name": "Pants",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 724,
+                "name": "Sudithar",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 725,
+                "name": "Sports Wear",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 726,
+                "name": "Fancy Items",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 727,
+                "name": "Stationary Items",
+                "mainCategoryId": 700,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 800,
+        "name": "Toys,Baby Products, Kids Fashion",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 801,
+                "name": "Toys & Gaming",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 802,
+                "name": "Baby Care",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 803,
+                "name": "Baby Feeding Bottle & Accessories",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 804,
+                "name": "Diapers",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 805,
+                "name": "Baby Wish List",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 806,
+                "name": "Toys Gifting Store",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 807,
+                "name": "Baby Bath, Skin & Grooming",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 808,
+                "name": "Strollers & Prams",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 809,
+                "name": "Nursing & Feeding",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 810,
+                "name": "Kids Footwears",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 811,
+                "name": "Kids' Clothing",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 812,
+                "name": "School Bags",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 813,
+                "name": "Kids' Watches",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 814,
+                "name": "Others",
+                "mainCategoryId": 800,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 900,
+        "name": "Book showroom",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 901,
+                "name": "All Books",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 902,
+                "name": "Literature & Fiction Books",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 903,
+                "name": "Editor's Corner",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 904,
+                "name": "All Standard Textbooks",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 905,
+                "name": "Children & Teens Books",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 906,
+                "name": "Historical & Humanities Books",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 907,
+                "name": "Indian Language Books",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 908,
+                "name": "Entrance Exams Books",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 909,
+                "name": "Cookery  & Food Books",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 910,
+                "name": "Religion & Spirituality Books",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 911,
+                "name": "English Language Teaching",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 912,
+                "name": "Others",
+                "mainCategoryId": 900,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 1000,
+        "name": "TV, Appliances, Electronics",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 1001,
+                "name": "Small Home Appliances",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1002,
+                "name": "Kitchen Accessories",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1003,
+                "name": "Healthy Living Appliances",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1004,
+                "name": "Stell Utensils",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1005,
+                "name": "Cookware & Nonstick",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1006,
+                "name": "Flask&Casserole",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1007,
+                "name": "Crockery &Cutlery",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1008,
+                "name": "Headphones & Speakers",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1009,
+                "name": "Televisions",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1010,
+                "name": "Home Entertainment Systems",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1011,
+                "name": "MP3, Media Players & Accessories",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1012,
+                "name": "Audio & Video Accessories",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1013,
+                "name": "Cameras & Accessories",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1014,
+                "name": "DSLR Cameras",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1015,
+                "name": "Air Conditioners, Refrigerators & Washing Machines",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1016,
+                "name": "Heating & Cooling Appliances",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1017,
+                "name": "Others",
+                "mainCategoryId": 1000,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 1100,
+        "name": "Mobiles & Computers",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 1101,
+                "name": "All  Mobile Phones and Tablets",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1102,
+                "name": "Headphones and Memory card",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1103,
+                "name": "All Computers & Accessories",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1104,
+                "name": "Deskstop PC's",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1105,
+                "name": "All Mobile Accessories",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1106,
+                "name": "Networking Devices",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1107,
+                "name": "All Certified Refurbished",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1108,
+                "name": "Wearable Devices",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1109,
+                "name": "Smart Home",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1110,
+                "name": "Software",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1111,
+                "name": "Laptops",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1112,
+                "name": "Drives & Storage",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1113,
+                "name": "Printers & Ink Cartridges",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1114,
+                "name": "Game Zone",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1115,
+                "name": "Monitors",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1116,
+                "name": "Others",
+                "mainCategoryId": 1100,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 1200,
+        "name": "Home, Kitchen, Pets",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 1201,
+                "name": "Tableware & Dinningware",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1202,
+                "name": "Indoor & Outdoor Lighting",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1203,
+                "name": "Home Décor",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1204,
+                "name": "Home Storage",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1205,
+                "name": "Home Improvement",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1206,
+                "name": "Festive Decor & Gifting",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1207,
+                "name": "Home Furnishing",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1208,
+                "name": "Kitchen Storage & Containers",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1209,
+                "name": "Furniture",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1210,
+                "name": "Kitchen, Cookware & Serveware",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1211,
+                "name": "Bedroom Linen",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1212,
+                "name": "Garden & Outdoors",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1213,
+                "name": "All Certified Refurbished",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1214,
+                "name": "Sewing & Craft Supplies",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1215,
+                "name": "All Pet Animals Supplies",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1216,
+                "name": "Fish & Aquatics",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1217,
+                "name": "All Pet Food Products",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1218,
+                "name": "Others",
+                "mainCategoryId": 1200,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 1300,
+        "name": "Car, Motorbike, Industrial",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 1301,
+                "name": "Car Parts &Accessories",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1302,
+                "name": "Car & Bike Care",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1303,
+                "name": "Car Electronics",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1304,
+                "name": "All Car & Motorbike Products",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1305,
+                "name": "Motorbike Accessories & Parts",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1306,
+                "name": "Industrial & Scientific Supplies",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1307,
+                "name": "Test, Measure & Inspect",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1308,
+                "name": "Lab & Scientific",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1309,
+                "name": "Janitorial & Sanitation Supplies",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1310,
+                "name": "Industrial Measurement Devices",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1311,
+                "name": "Safety Products",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1312,
+                "name": "Packing & Shipping Products",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1313,
+                "name": "Bicycle & Accessories",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1314,
+                "name": "Others",
+                "mainCategoryId": 1300,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 1400,
+        "name": "Sports, Fitness, Bags, Luggage, Games",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 1401,
+                "name": "Cricket",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1402,
+                "name": "Badminton",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1403,
+                "name": "Cycling",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1404,
+                "name": "Football",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1405,
+                "name": "Running",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1406,
+                "name": "Camping & Hiking",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1407,
+                "name": "Fitness Accessories",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1408,
+                "name": "Yoga",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1409,
+                "name": "Strength Training",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1410,
+                "name": "Cardio Equipment",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1411,
+                "name": "Certified Refurbished",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1412,
+                "name": "All Exercise & Fitness",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1413,
+                "name": "All Sports, Fitness & Outdoors",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1414,
+                "name": "Backpacks & Rucksacks",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1415,
+                "name": "Travel Duffles, Suitcases & Trolley Bags",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1416,
+                "name": "Travel Accessories &Wallets",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1417,
+                "name": "Gaming Consoles",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1418,
+                "name": "Gaming Accessories",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1419,
+                "name": "All Video Games",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1420,
+                "name": "Others",
+                "mainCategoryId": 1400,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 1500,
+        "name": "Gift Cards & Mobile Recharges",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 1501,
+                "name": "All Gift Cards",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1502,
+                "name": "Popular Gift Cards",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1503,
+                "name": "Gift Boxes, Gift Tags, Greeting Cards",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1504,
+                "name": "Popular Brand Gift Vouchers",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1505,
+                "name": "Birthday Gift Cards",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1506,
+                "name": "Wedding & Anniversary",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1507,
+                "name": "Best Wishes & Thank You Cards",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1508,
+                "name": "Corporate Gift Cards",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1509,
+                "name": "Festival Brochure",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1510,
+                "name": "Mobile Recharges",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1511,
+                "name": "Others",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1512,
+                "name": "Makeup Products",
+                "mainCategoryId": 1500,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 1600,
+        "name": "Construction works products",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 1601,
+                "name": "Bricks & Bricks Design",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1602,
+                "name": "All Branded Cements",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1603,
+                "name": "All Types of Sand",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1604,
+                "name": "Glass & Tiles",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1605,
+                "name": "Safety Measures Tools",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1606,
+                "name": "All Types Steel Bars",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1607,
+                "name": "Plumbing & Carpentry Tools",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1608,
+                "name": "Civil Engineering Tools",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1609,
+                "name": "All Wood Works",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1610,
+                "name": "Pipes & Motors",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1611,
+                "name": "All Branded Paints",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1612,
+                "name": "Electrical Parts & Wires",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1613,
+                "name": "Others",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1614,
+                "name": "Cleaning & Maintenance",
+                "mainCategoryId": 1600,
+                "imageUrl": "SUB_CATEGORY/c1ea4472-bbbb-4311-b667-201e06ac04ac"
+            },
+            {
+                "categoryId": 1615,
+                "name": "Screws & Fasteners",
+                "mainCategoryId": 1600,
+                "imageUrl": "SUB_CATEGORY/6ec78d68-4026-444c-b6ca-47300a3b018a"
+            },
+            {
+                "categoryId": 1616,
+                "name": "Plumbing Accessories",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1617,
+                "name": "House Electrical Accessories",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1618,
+                "name": "Lights",
+                "mainCategoryId": 1600,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 1800,
+        "name": "Heavy Machinery",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 1801,
+                "name": "Rice Harvesting Machine",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1802,
+                "name": "Tractor",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1803,
+                "name": "Lorry",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1804,
+                "name": "Pile Boring Machine",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1805,
+                "name": "Smooth Wheel Compactor",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1806,
+                "name": "Tower Crane",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1807,
+                "name": "Loader",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1808,
+                "name": "Bulldrozer",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1809,
+                "name": "Motor Grader",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1810,
+                "name": "Telehandler",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1811,
+                "name": "Sprayers",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1812,
+                "name": "Planter Machine",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1813,
+                "name": "Gravel Making Machine",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1814,
+                "name": "Others",
+                "mainCategoryId": 1800,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 1900,
+        "name": "Others",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 1901,
+                "name": "Art Gallery",
+                "mainCategoryId": 1900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1902,
+                "name": "Fuel & Gas Supply",
+                "mainCategoryId": 1900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1903,
+                "name": "Newspaper",
+                "mainCategoryId": 1900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1904,
+                "name": "Water Supply",
+                "mainCategoryId": 1900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1905,
+                "name": "Speciality Store (Handicraft Products)",
+                "mainCategoryId": 1900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1906,
+                "name": "Meat",
+                "mainCategoryId": 1900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 1907,
+                "name": "Others",
+                "mainCategoryId": 1900,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 2000,
+        "name": "Agriculture",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 2001,
+                "name": "Grain Pulses And Cerals",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2002,
+                "name": "Spices&Condiments",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2004,
+                "name": "Seeds & Oil Seeds",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2005,
+                "name": "Floriculture",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2006,
+                "name": "Spinach & Tuber",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2007,
+                "name": "Herbs and Herbal products",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2008,
+                "name": "Dry Fruits and Dehydrated products",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2009,
+                "name": "Rubber forages",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2010,
+                "name": "Cotton,Sugarcane and Coconut",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2011,
+                "name": "Organic Products",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2012,
+                "name": "Livestock Products",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2013,
+                "name": "Fertilizer, Pesticieds, Fodders and Bran",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2014,
+                "name": "Others",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2015,
+                "name": "Vegetables",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2016,
+                "name": "Fruits",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2017,
+                "name": "Nursery plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2018,
+                "name": "Indoor Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2019,
+                "name": "Outdoor Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2020,
+                "name": "Gifting Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2024,
+                "name": "Shrub Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2025,
+                "name": "Seasonal Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2026,
+                "name": "Hanging Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2027,
+                "name": "Bonsai Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2028,
+                "name": "Cactus Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2029,
+                "name": "Succulent Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2030,
+                "name": "Climber Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2031,
+                "name": "Carpet Grasses",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2032,
+                "name": "Fruit Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2033,
+                "name": "Herbal Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2034,
+                "name": "Air Purifier Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2035,
+                "name": "Green Wall Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2036,
+                "name": "Flower Plants",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2037,
+                "name": "Tools",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2038,
+                "name": "Cocopeak",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2039,
+                "name": "Uram",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2040,
+                "name": "Bags",
+                "mainCategoryId": 2000,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 2100,
+        "name": "Meat and Fish Shop",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 2101,
+                "name": "Beef",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2102,
+                "name": "Pork",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2103,
+                "name": "Turkey",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2104,
+                "name": "Duck",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2105,
+                "name": "Rabbit",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2106,
+                "name": "Dove",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2107,
+                "name": "Quail",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2108,
+                "name": "Sausages",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2109,
+                "name": "Bacon",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2110,
+                "name": "Eggs",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2111,
+                "name": "Crab",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2112,
+                "name": "Chicken",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2113,
+                "name": "Mutton ",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2115,
+                "name": "Fish",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2116,
+                "name": "Shrimp",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2117,
+                "name": "Prawn",
+                "mainCategoryId": 2100,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 2200,
+        "name": "Laundry",
+        "imageUrl": null,
+        "subCategories": [
+            {
+                "categoryId": 2201,
+                "name": "Steam Ironing",
+                "mainCategoryId": 2200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2202,
+                "name": "Dry Clean",
+                "mainCategoryId": 2200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2203,
+                "name": "Washing",
+                "mainCategoryId": 2200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2204,
+                "name": "Roll Polish",
+                "mainCategoryId": 2200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2205,
+                "name": "Dyeing",
+                "mainCategoryId": 2200,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2206,
+                "name": "Saree Pre Pleating",
+                "mainCategoryId": 2200,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 2300,
+        "name": "Saloon & Bridal",
+        "imageUrl": "CATEGORY/9be01f5b-008a-4991-9821-2f0ebc6bd909",
+        "subCategories": [
+            {
+                "categoryId": 2301,
+                "name": "Threading",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2302,
+                "name": "Men",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2303,
+                "name": "Women",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2304,
+                "name": "Children",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2305,
+                "name": "Nail Art Combo",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2306,
+                "name": "Nail Art Finger",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2307,
+                "name": "Detan",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2308,
+                "name": "Skin Treatments ",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2309,
+                "name": "Skin Care",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2310,
+                "name": "Brazilian Waxing  ",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2311,
+                "name": "Cartridge Waxing",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2312,
+                "name": "Balayage Ombre  ",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2313,
+                "name": "Fashion Colouring",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2314,
+                "name": "Global Colouring",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2315,
+                "name": "Hair Colouring",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2316,
+                "name": "Head Massage",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2317,
+                "name": "Hair Fibre",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2318,
+                "name": "Texture Change Treat",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2319,
+                "name": "Premium Hair Care",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2320,
+                "name": "Hair Care",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2321,
+                "name": "Styling",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2322,
+                "name": "Women Haircuts",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2323,
+                "name": "Body Care",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2324,
+                "name": "Pedicure",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2325,
+                "name": "Manicure",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2326,
+                "name": "Hair Spa",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2327,
+                "name": "Hair Transformation",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2328,
+                "name": "Trim and Shave",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2329,
+                "name": "Men Haircuts",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2330,
+                "name": "Add Ons",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2331,
+                "name": "Waxing",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2332,
+                "name": "Facial",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2333,
+                "name": "Makeup",
+                "mainCategoryId": 2300,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 2400,
+        "name": "Cracker",
+        "imageUrl": "CATEGORY/aa24767f-896c-46a0-b1d4-b4566ad3c3fc",
+        "subCategories": [
+            {
+                "categoryId": 2401,
+                "name": "Ground Crackers",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2402,
+                "name": "Aerial Crackers",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2403,
+                "name": "Sparkler Crackers",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2404,
+                "name": "Fancy  Novelty ",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2405,
+                "name": " Gift Boxes",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2406,
+                "name": "CHAKKARS",
+                "mainCategoryId": 2400,
+                "imageUrl": "SUB_CATEGORY/783eae49-8f47-4d37-baa9-41f21ecdb467"
+            },
+            {
+                "categoryId": 2407,
+                "name": "FLOWER POT",
+                "mainCategoryId": 2400,
+                "imageUrl": "SUB_CATEGORY/8d8764af-07d9-40a9-9ae6-a23eccaff599"
+            },
+            {
+                "categoryId": 2408,
+                "name": "ROCKET",
+                "mainCategoryId": 2400,
+                "imageUrl": "SUB_CATEGORY/f2b0a164-24d0-4bae-bb1f-fa9b4be75bde"
+            },
+            {
+                "categoryId": 2409,
+                "name": "TWINKLING",
+                "mainCategoryId": 2400,
+                "imageUrl": "SUB_CATEGORY/a10ba48e-f6fa-4bda-b31e-d289558b3e6e"
+            },
+            {
+                "categoryId": 2410,
+                "name": "PENCIL",
+                "mainCategoryId": 2400,
+                "imageUrl": "SUB_CATEGORY/cae66cee-32a2-4863-935f-4380b05c2fb3"
+            },
+            {
+                "categoryId": 2411,
+                "name": "LOOSE CRACKERS",
+                "mainCategoryId": 2400,
+                "imageUrl": "SUB_CATEGORY/8a00584e-fe8f-4414-bdfe-addff98d6410"
+            },
+            {
+                "categoryId": 2412,
+                "name": "ATOM BOMB",
+                "mainCategoryId": 2400,
+                "imageUrl": "SUB_CATEGORY/91b39692-4164-4c7d-b2ad-2a6e0e763947"
+            },
+            {
+                "categoryId": 2413,
+                "name": "DIGITAL LAR",
+                "mainCategoryId": 2400,
+                "imageUrl": "SUB_CATEGORY/d3099368-3d75-461a-9274-3b97572f0723"
+            },
+            {
+                "categoryId": 2414,
+                "name": "MULTI SHOTS",
+                "mainCategoryId": 2400,
+                "imageUrl": "SUB_CATEGORY/0729ff26-2ab6-4d81-aea5-3a45c5ea64a4"
+            },
+            {
+                "categoryId": 2415,
+                "name": "Others",
+                "mainCategoryId": 2400,
+                "imageUrl": "SUB_CATEGORY/073fff8a-0b25-46f3-b44c-b80d24d1fb25"
+            },
+            {
+                "categoryId": 2416,
+                "name": "Sky Shot",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2417,
+                "name": "Special",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2418,
+                "name": "Standard Fireworks",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2419,
+                "name": "Party Crackers",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2420,
+                "name": "Bomb",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2421,
+                "name": "Crackers",
+                "mainCategoryId": 2400,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 2500,
+        "name": "Bakery",
+        "imageUrl": "CATEGORY/5934fbec-4bb3-4e31-880b-b1afa92199cc",
+        "subCategories": [
+            {
+                "categoryId": 2501,
+                "name": "Bread",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2502,
+                "name": "Candy",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2503,
+                "name": "Cakes",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2504,
+                "name": "Biscuits",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2505,
+                "name": "Cupcakes",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2506,
+                "name": "Cheesecake",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2507,
+                "name": "Snack Cakes",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2508,
+                "name": "Cookies",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2509,
+                "name": "Donuts",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2510,
+                "name": "Wedding Cake",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2511,
+                "name": "Bun",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2512,
+                "name": "Sweet",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2513,
+                "name": "Puffs",
+                "mainCategoryId": 2500,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 2700,
+        "name": "Fragrant Plants",
+        "imageUrl": "CATEGORY/6f67b366-0ebe-4abc-bfd0-1779f6138c7e",
+        "subCategories": []
+    },
+    {
+        "categoryId": 2800,
+        "name": "Chicken Sandwidch",
+        "imageUrl": "CATEGORY/c5611681-521c-45cc-818c-d8972549b66f",
+        "subCategories": []
+    },
+    {
+        "categoryId": 2900,
+        "name": "Photo Studio",
+        "imageUrl": "CATEGORY/7fa2343b-ded6-4a9a-ace4-3beac0197212",
+        "subCategories": [
+            {
+                "categoryId": 2901,
+                "name": "Toys",
+                "mainCategoryId": 2900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2902,
+                "name": "Gifts",
+                "mainCategoryId": 2900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2903,
+                "name": "Keychain",
+                "mainCategoryId": 2900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2904,
+                "name": "Designed Frames",
+                "mainCategoryId": 2900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2905,
+                "name": "Wallet",
+                "mainCategoryId": 2900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2906,
+                "name": "Belt",
+                "mainCategoryId": 2900,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 2907,
+                "name": "Money Bank",
+                "mainCategoryId": 2900,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 3000,
+        "name": "Games",
+        "imageUrl": "CATEGORY/5693ea91-883a-4670-a57f-3f70f1b09935",
+        "subCategories": [
+            {
+                "categoryId": 3001,
+                "name": "Games",
+                "mainCategoryId": 3000,
+                "imageUrl": null
+            }
+        ]
+    },
+    {
+        "categoryId": 3100,
+        "name": "Aari Material",
+        "imageUrl": "CATEGORY/24ac6b59-fe22-422d-bea8-1b5df8841b52",
+        "subCategories": [
+            {
+                "categoryId": 3101,
+                "name": "Stones",
+                "mainCategoryId": 3100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 3102,
+                "name": "Beads and Mirrors",
+                "mainCategoryId": 3100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 3103,
+                "name": "Wire Zari",
+                "mainCategoryId": 3100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 3104,
+                "name": "Thread",
+                "mainCategoryId": 3100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 3105,
+                "name": "Frame and stand",
+                "mainCategoryId": 3100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 3106,
+                "name": "Aari tools,Needles",
+                "mainCategoryId": 3100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 3107,
+                "name": "Bangles",
+                "mainCategoryId": 3100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 3108,
+                "name": "Earrings",
+                "mainCategoryId": 3100,
+                "imageUrl": null
+            },
+            {
+                "categoryId": 3109,
+                "name": "Blouse",
+                "mainCategoryId": 3100,
+                "imageUrl": null
+            }
+        ]
+    }
+]
